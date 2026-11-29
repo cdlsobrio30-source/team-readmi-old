@@ -1,6 +1,6 @@
 # Bitas & Vonn Pogi Boys
 ## About
-This repository is for our branching and merge conflict activity.
+We are enrolled in STEM, grade 9, section sodium 
 ## Members
 | Name  | Role  | GitHub Username  |
 |--------|--------|------------------|
