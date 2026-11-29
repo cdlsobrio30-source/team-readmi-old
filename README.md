@@ -1,4 +1,4 @@
-# Team Name
+# Bitas & Vonn Pogi Boys
 ## About
 This repository is for our branching and merge conflict activity.
 ## Contact
