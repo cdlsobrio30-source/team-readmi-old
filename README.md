@@ -1,6 +1,6 @@
 # Bitas & Vonn Pogi Boys
 ## About
-This repository is for our branching and merge conflict activity.
+We are PSHS Scholars in Grade 9
 ## Members
 | Name  | Role  | GitHub Username  |
 |--------|--------|------------------|
